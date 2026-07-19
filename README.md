@@ -1,1 +1,1 @@
-# issue-repo
+# issue-repository
